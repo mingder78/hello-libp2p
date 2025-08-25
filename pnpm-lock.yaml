@@ -29,6 +29,9 @@ importers:
       '@libp2p/tcp':
         specifier: ^10.1.19
         version: 10.1.19
+      install:
+        specifier: ^0.13.0
+        version: 0.13.0
       libp2p:
         specifier: ^2.10.0
         version: 2.10.0
@@ -212,6 +215,10 @@ packages:
 
   ieee754@1.2.1:
     resolution: {integrity: sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==}
+
+  install@0.13.0:
+    resolution: {integrity: sha512-zDml/jzr2PKU9I8J/xyZBQn8rPCAY//UOYNmR01XwNwyfhEWObo2SWfSl1+0tm1u6PhxLwDnfsT/6jB7OUxqFA==}
+    engines: {node: '>= 0.10'}
 
   interface-datastore@8.3.2:
     resolution: {integrity: sha512-R3NLts7pRbJKc3qFdQf+u40hK8XWc0w4Qkx3OFEstC80VoaDUABY/dXA2EJPhtNC+bsrf41Ehvqb6+pnIclyRA==}
@@ -801,6 +808,8 @@ snapshots:
   hashlru@2.3.0: {}
 
   ieee754@1.2.1: {}
+
+  install@0.13.0: {}
 
   interface-datastore@8.3.2:
     dependencies:

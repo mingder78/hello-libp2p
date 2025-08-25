@@ -36,6 +36,7 @@
     "@libp2p/kad-dht": "^15.1.11",
     "@libp2p/ping": "^2.0.37",
     "@libp2p/tcp": "^10.1.19",
+    "install": "^0.13.0",
     "libp2p": "^2.10.0",
     "multiaddr": "^10.0.1"
   }
