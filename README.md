@@ -11,7 +11,7 @@ libp2p has stopped
 ✨  Done in 2.61s.
 ```
 
-# v0.0.2
+# v0.0.2 peer discovery
 
 ```
 node src/1-dht.js
@@ -25,4 +25,15 @@ Connection established to: QmaCpDMGvV2BGHeYERUEnRQAwe3N8SzbUtfsmvsqQLuvuJ
 Connection established to: QmcZf59bWwK5XFi76CZX8cbJ4BhTzzA3gU1ZjYZcYW3dwt
 Connection established to: QmNnooDu7bfjPFoTZYxMNLWUQJyrVwtbZg5gBMjTezGAJN
 Connection established to: QmbLHAnMoJPWSCR5Zhtx6BHJX9KiKNN6tpvbUcqanj75Nb
+```
+
+# v0.0.3 ping
+
+```
+node src/ping.js
+libp2p has started
+listening on addresses:
+/ip4/127.0.0.1/tcp/53407/p2p/12D3KooWG6r2mWTckdGjwB3ELhLRf6XNwc7EzL6mEWWQuyq88qn2
+no remote peer address given, skipping ping
+^Clibp2p has stopped
 ```
