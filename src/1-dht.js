@@ -16,19 +16,13 @@ const node = await createLibp2p({
   },
   transports: [tcp()],
   streamMuxers: [yamux()],
-  connectionEncrypters: [noise()],
+ 
   peerDiscovery: [
     bootstrap({
       list: bootstrappers
     })
   ],
   services: {
-    kadDHT: kadDHT({
-      protocol: '/ipfs/lan/kad/1.0.0',
-      peerInfoMapper: removePublicAddressesMapper,
-      clientMode: false
-    }),
-    identify: identify(),
     ping: ping()
   }
 })
